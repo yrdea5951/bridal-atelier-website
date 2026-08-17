@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أتيليه ديمو | لفساتين الزفاف</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- خط تجوال من Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- 1. الشريط العلوي (Navbar) -->
+    <header class="navbar">
+        <div class="logo">ديمو<span>Demo</span></div>
+        <nav>
+            <ul>
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#services">خدماتنا</a></li>
+                <li><a href="#offers">العروض والفساتين</a></li>
+                <li><a href="#booking">حجز واستعلام</a></li>
+            </ul>
+        </nav>
+        <a href="#booking" class="btn-primary">احجزي موعدك</a>
+    </header>
+
+    
+    <!-- 2. السكشن الترحيبي (Hero Section) -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>إطلالة أسطورية لليلة العمر مع أتيليه ديمو</h1>
+            <p>اكتشفي أحدث صيحات فساتين الزفاف الفاخرة المصممة لترسمي بها أجمل ذكرياتك.</p>
+            <a href="#offers" class="btn-secondary">تصفحي المجموعات</a>
+        </div>
+    </section>
+
+
+
+    <!-- 3. سكشن الخدمات (Services) -->
+    <section id="services" class="section">
+        <h2 class="section-title">خدماتنا المميزة</h2>
+        <div class="cards-grid">
+            <div class="service-card">
+                <div class="icon">✨</div>
+                <h3>تفصيل وتصميم خاص</h3>
+                <p>ننفذ لكِ فستان أحلامك بأعلى جودة لمسات خياطة راقية.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">👑</div>
+                <h3>تأجير وبيع أحدث الموديلات</h3>
+                <p>تشكيلة واسعة من الفساتين الجاهزة للبيع أو الإيجار لأول مرة.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">💎</div>
+                <h3>تنسيق الإكسسوارات والطرحة</h3>
+                <p>نوفر لكِ كافة الملحقات لتكتمل إطلالتك الملوكية في يومك المميز.</p>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- 4. سكشن العروض والفساتين (Offers & Collection) -->
+    <section id="offers" class="section bg-light">
+        <h2 class="section-title">أحدث الفساتين والعروض</h2>
+        <div class="cards-grid">
+            
+            <!-- كارت 1 -->
+            <a href="product-details.html?id=1" class="dress-card">
+                <div class="badge">خصم 20%</div>
+                <img src="https://images.unsplash.com/photo-1594552072238-b8a33785b261?auto=format&fit=crop&w=600&q=80" alt="فستان الأميرة الملكي">
+                <div class="card-info">
+                    <h3>فستان الأميرة المنفوش </h3>
+                    <p class="category">المجموعة الكلاسيكية</p>
+                    <p class="price"><span>15,000 ج.م</span> 12,000 ج.م</p>
+                </div>
+            </a>
+
+            <!-- كارت 2 -->
+            <a href="demo2.html" class="dress-card">
+                <div class="badge">الأكثر طلباً</div>
+                <img src="images/77.jpg" alt="فستان سندريلا">
+                <div class="card-info">
+                    <h3>الفستان الانسيابي</h3>
+                    <p class="category">مجموعة 2026</p>
+                    <p class="price">12,000 ج.م</p>
+                </div>
+            </a>
+
+            <!-- كارت 3 -->
+            <a href="demo.html" class="dress-card">
+                <div class="badge">عرض خاص</div>
+                <img src="images/5.jpg" alt="فستان ذيل السمكة">
+                <div class="card-info">
+                    <h3>فستان ذيل السمكة (Mermaid)</h3>
+                    <p class="category">التصميم المودرن</p>
+                    <p class="price">14,000 ج.م</p>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- 5. سكشن حجز موعد واستعلام (Booking & Inquiry Form) -->
+    <section id="booking" class="section">
+        <div class="form-container">
+            <h2 class="section-title">حجز بروفة / استعلام</h2>
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label>الاسم بالكامل</label>
+                    <input type="text" placeholder="أدخلي اسمكِ هنا" required>
+                </div>
+                <div class="form-group">
+                    <label>رقم الهاتف / الواتساب</label>
+                    <input type="tel" placeholder="01XXXXXXXXX" required>
+                </div>
+                <div class="form-group">
+                    <label>نوع الخدمة المطلوب الاستعلام عنها</label>
+                    <select required>
+                        <option value="">اختر الخدمة...</option>
+                        <option value="rental">إيجار فستان</option>
+                        <option value="buy">شراء فستان</option>
+                        <option value="custom">تفصيل خاص</option>
+                        <option value="inquiry">استفسار عام</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>تاريخ الموعد المقترح للبروفة</label>
+                    <input type="date" required>
+                </div>
+                <button type="submit" class="btn-primary btn-block">تأكيد طلب الحجز</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 6. الفوتر (Footer) -->
+    <footer>
+        <p>جميع الحقوق محفوظة © 2026 أتيليه ديمو (Demo) لفساتين الزفاف</p>
+    </footer>
+
+</body>
+</html>
